@@ -1,0 +1,50 @@
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/auth/login","hasCookieToken":false,"hasHeaderToken":false,"hasToken":false},"timestamp":1773145085910,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/auth/login","hasCookieToken":false,"hasHeaderToken":false,"hasToken":false},"timestamp":1773145090073,"runId":"run1","hypothesisId":"A"}
+{"location":"login/page.tsx:17","message":"Login submit started","data":{"email":"ali.memon1507@gmail.com"},"timestamp":1773145122889,"runId":"run1","hypothesisId":"A"}
+{"location":"login/page.tsx:22","message":"API call starting","data":{"url":"/auth/login"},"timestamp":1773145122889,"runId":"run1","hypothesisId":"B"}
+{"location":"login/page.tsx:25","message":"API call successful","data":{"hasToken":true,"hasUser":true},"timestamp":1773145123119,"runId":"run1","hypothesisId":"B"}
+{"location":"login/page.tsx:28","message":"Token stored in localStorage","data":{"tokenStored":true},"timestamp":1773145123119,"runId":"run1","hypothesisId":"A"}
+{"location":"login/page.tsx:31","message":"Router.push called","data":{"target":"/dashboard"},"timestamp":1773145123120,"runId":"run1","hypothesisId":"C"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/auth/login","hasCookieToken":false,"hasHeaderToken":false,"hasToken":false},"timestamp":1773145123141,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/.well-known/appspecific/com.chrome.devtools.json","hasCookieToken":false,"hasHeaderToken":false,"hasToken":false},"timestamp":1773145128577,"runId":"run1","hypothesisId":"A"}
+{"location":"login/page.tsx:17","message":"Login submit started","data":{"email":"ali.memon1507@gmail.com"},"timestamp":1773145135142,"runId":"run1","hypothesisId":"A"}
+{"location":"login/page.tsx:22","message":"API call starting","data":{"url":"/auth/login"},"timestamp":1773145135144,"runId":"run1","hypothesisId":"B"}
+{"location":"login/page.tsx:25","message":"API call successful","data":{"hasToken":true,"hasUser":true},"timestamp":1773145135225,"runId":"run1","hypothesisId":"B"}
+{"location":"login/page.tsx:28","message":"Token stored in localStorage","data":{"tokenStored":true},"timestamp":1773145135225,"runId":"run1","hypothesisId":"A"}
+{"location":"login/page.tsx:31","message":"Router.push called","data":{"target":"/dashboard"},"timestamp":1773145135225,"runId":"run1","hypothesisId":"C"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/auth/login","hasCookieToken":false,"hasHeaderToken":false,"hasToken":false},"timestamp":1773145167997,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/auth/login","hasCookieToken":false,"hasHeaderToken":false,"hasToken":false},"timestamp":1773145171781,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/auth/login","hasCookieToken":false,"hasHeaderToken":false,"hasToken":false},"timestamp":1773145177768,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/auth/login","hasCookieToken":false,"hasHeaderToken":false,"hasToken":false},"timestamp":1773145184218,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/","hasCookieToken":false,"hasHeaderToken":false,"hasToken":false},"timestamp":1773145205926,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/auth/login","hasCookieToken":false,"hasHeaderToken":false,"hasToken":false},"timestamp":1773145215309,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/auth/login","hasCookieToken":false,"hasHeaderToken":false,"hasToken":false},"timestamp":1773145218934,"runId":"run1","hypothesisId":"A"}
+{"location":"login/page.tsx:17","message":"Login submit started","data":{"email":"ali.memon1507@gmail.com"},"timestamp":1773145229992,"runId":"run1","hypothesisId":"A"}
+{"location":"login/page.tsx:22","message":"API call starting","data":{"url":"/auth/login"},"timestamp":1773145229993,"runId":"run1","hypothesisId":"B"}
+{"location":"login/page.tsx:25","message":"API call successful","data":{"hasToken":true,"hasUser":true},"timestamp":1773145230168,"runId":"run1","hypothesisId":"B"}
+{"location":"login/page.tsx:36","message":"Token stored in localStorage and cookie","data":{"tokenStored":true,"cookieSet":true},"timestamp":1773145230169,"runId":"post-fix","hypothesisId":"A"}
+{"location":"login/page.tsx:31","message":"Router.push called","data":{"target":"/dashboard"},"timestamp":1773145230170,"runId":"run1","hypothesisId":"C"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/dashboard","hasCookieToken":true,"hasHeaderToken":false,"hasToken":true},"timestamp":1773145230179,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/.well-known/appspecific/com.chrome.devtools.json","hasCookieToken":true,"hasHeaderToken":false,"hasToken":true},"timestamp":1773145235730,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/dashboard","hasCookieToken":true,"hasHeaderToken":false,"hasToken":true},"timestamp":1773145236088,"runId":"run1","hypothesisId":"A"}
+{"location":"ProtectedRoute.tsx:12","message":"ProtectedRoute token check","data":{"hasToken":true},"timestamp":1773145237112,"runId":"run1","hypothesisId":"E"}
+{"location":"ProtectedRoute.tsx:12","message":"ProtectedRoute token check","data":{"hasToken":true},"timestamp":1773145237113,"runId":"run1","hypothesisId":"E"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/trading","hasCookieToken":true,"hasHeaderToken":false,"hasToken":true},"timestamp":1773145243685,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/trading","hasCookieToken":true,"hasHeaderToken":false,"hasToken":true},"timestamp":1773145244400,"runId":"run1","hypothesisId":"A"}
+{"location":"ProtectedRoute.tsx:12","message":"ProtectedRoute token check","data":{"hasToken":true},"timestamp":1773145244469,"runId":"run1","hypothesisId":"E"}
+{"location":"ProtectedRoute.tsx:12","message":"ProtectedRoute token check","data":{"hasToken":true},"timestamp":1773145244470,"runId":"run1","hypothesisId":"E"}
+{"location":"ProtectedRoute.tsx:12","message":"ProtectedRoute token check","data":{"hasToken":true},"timestamp":1773145270885,"runId":"run1","hypothesisId":"E"}
+{"location":"ProtectedRoute.tsx:12","message":"ProtectedRoute token check","data":{"hasToken":true},"timestamp":1773145270886,"runId":"run1","hypothesisId":"E"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/dashboard","hasCookieToken":true,"hasHeaderToken":false,"hasToken":true},"timestamp":1773145270910,"runId":"run1","hypothesisId":"A"}
+{"location":"ProtectedRoute.tsx:12","message":"ProtectedRoute token check","data":{"hasToken":true},"timestamp":1773145277729,"runId":"run1","hypothesisId":"E"}
+{"location":"ProtectedRoute.tsx:12","message":"ProtectedRoute token check","data":{"hasToken":true},"timestamp":1773145277730,"runId":"run1","hypothesisId":"E"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/trading","hasCookieToken":true,"hasHeaderToken":false,"hasToken":true},"timestamp":1773145277755,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/settlement","hasCookieToken":true,"hasHeaderToken":false,"hasToken":true},"timestamp":1773145281338,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/settlement","hasCookieToken":true,"hasHeaderToken":false,"hasToken":true},"timestamp":1773145286508,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/trading","hasCookieToken":true,"hasHeaderToken":false,"hasToken":true},"timestamp":1773145291313,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/dashboard","hasCookieToken":true,"hasHeaderToken":false,"hasToken":true},"timestamp":1773145293098,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/trading","hasCookieToken":true,"hasHeaderToken":false,"hasToken":true},"timestamp":1773145294307,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/dashboard","hasCookieToken":true,"hasHeaderToken":false,"hasToken":true},"timestamp":1773145295227,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/dashboard","hasCookieToken":true,"hasHeaderToken":false,"hasToken":true},"timestamp":1773145298899,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/dashboard","hasCookieToken":true,"hasHeaderToken":false,"hasToken":true},"timestamp":1773145318425,"runId":"run1","hypothesisId":"A"}
+{"location":"middleware.ts:5","message":"Middleware token check","data":{"path":"/dashboard","hasCookieToken":true,"hasHeaderToken":false,"hasToken":true},"timestamp":1773145318490,"runId":"run1","hypothesisId":"A"}
